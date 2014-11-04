@@ -4,8 +4,7 @@ Classe personnage fonctionnelle ie statistique + techniques  classes ainsi que l
 
 # Version 0.2.0
 
-IA de combat pour qqch comme  mii en peril( jeu street pass 3DS ).
-(Salle avec un ou plusieur mobs -> combat -> salle clean -> salle suivant (revenir a l'etape 1)). 
+IA de combat pour qqch comme  mii en peril( jeu street pass 3DS ) ie Salle avec un ou plusieur mobs -> combat -> salle clean -> salle suivant (revenir a l'etape 1). 
 
 # Version 0.3.0
 
