@@ -1,11 +1,10 @@
 # Version 0.1.0
 
-Classe personnage fonctionnelle ie statistique + techniques + items + classes ainsi que les methodes pour attaquer + utiliserItem + Mort + heal + lvlUp + promote + loot + gestion inventaire
+Classe personnage fonctionnelle ie statistique + techniques  classes ainsi que les methodes pour attaquer +  Mort + heal + lvlUp + promote
 
 # Version 0.2.0
 
-
-Classes maps et worldMaps avec (personnage) zoneDeDeplacement + ZoneAction et les methodes de gestions de portée des armes cumulé avec les/la methode(s) pour le deplacement sur les maps(world et dungeon) en ligne ie vous êtes en (9,6) et vous allez en (12;6).
+IA de combat pour qqch comme  mii en peril( jeu street pass 3DS ).
 
 # Version 0.3.0
 
@@ -13,9 +12,13 @@ Affichage en console/terminal (un truc moche).
 
 # Version 0.4.0
 
-Classes IAAgresive, IAPrudente(maybe) et un generateur de mobs.
+Classes maps et worldMaps avec (personnage) zoneDeDeplacement + ZoneAction et les methodes de gestions de portée des armes cumulé avec les/la methode(s) pour le deplacement sur les maps(world et dungeon) en ligne ie vous êtes en (9,6) et vous allez en (12;6).
+
+Classes IAAgresive et un generateur de mobs.
 
 # Version 0.5.0
+
+(maybe IAPrudente)
 
 Creation et gestion des villes ainsi que des NPCs amicaux ie marchands, NPC Alicia, gardes et les éléments idle games ie le village.
 
