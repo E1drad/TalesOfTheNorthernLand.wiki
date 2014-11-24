@@ -1,5 +1,5 @@
-1. soulager le main
-1. Instancieur (4 vectors <Armes> <ClasseHéroïque> <ClasseParangon> <ClasseDivine>) (semi objectPool)
+1. soulager le main //check
+1. Instancieur (4 vectors <Armes> <ClasseHéroïque> <ClasseParangon> <ClasseDivine>) (semi objectPool) //check
 1. tester le decorateur
 1. le setArme doit cloner l'arme au cause du Decorator (enfin il faut tester mais normalement oui)
 1. toucher pour continuer (http://www.cplusplus.com/forum/beginner/2624/)
