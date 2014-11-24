@@ -12,3 +12,4 @@
 1. finir le createur de personnage + deux autres persos par défauts
 1. menu de levelup
 1. Promotion avec un contrôle sur les branches ?
+1. De la couleur !!!
