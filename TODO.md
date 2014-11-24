@@ -2,7 +2,7 @@
 1. Instancieur (4 vectors <Armes> <ClasseHéroïque> <ClasseParangon> <ClasseDivine>) (semi objectPool)
 1. tester le decorateur
 1. le setArme doit cloner l'arme au cause du Decorator (enfin il faut tester mais normalement oui)
-1. toucher pour continuer
+1. toucher pour continuer (http://www.cplusplus.com/forum/beginner/2624/)
 1. test promotion parangon ---> divin 
 1. test déchéance divin ---> parangon
 1. test déchéance parangon ---> héroïque
