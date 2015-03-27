@@ -4,5 +4,3 @@ Pour la liste des versions et leurs objectifs, nous devons atteindre les objecti
 
 ***
 --> voir TODO
-
-OMG REPORT!
